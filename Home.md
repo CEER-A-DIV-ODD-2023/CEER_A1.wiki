@@ -1,4 +1,4 @@
-team number: A1
+### ### team number: A1
 
 Mentor name: Dr. Shushant Jadav
 
@@ -10,7 +10,7 @@ Team details:
 |------|----|------|-----|-----|
 |1.|Raed|mechanical|belgaum|<img src="https://github.com/CEER-A-DIV-ODD-2023/CEER_A1/assets/146185800/dbdd07ce-b4e8-4fac-ac04-847298053eac" width="70" height="100">
 |2.|Anas|chemical|belgaum|
-|3.|Karuna|chemical|belgaum|
+|3.|Karuna|chemical|belgaum|<img src="https://github.com/CEER-A-DIV-ODD-2023/CEER_A1/assets/146189955/3a495d37-62e9-4bae-8b8f-183b9d8d69ae" width="70" height="100">
 |4.|Bharath|civil|yadgir|
 
 
