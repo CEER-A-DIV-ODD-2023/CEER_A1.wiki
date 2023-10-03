@@ -1,4 +1,4 @@
-### ### team number: A1
+ team number: A1
 
 Mentor name: Dr. Shushant Jadav
 
