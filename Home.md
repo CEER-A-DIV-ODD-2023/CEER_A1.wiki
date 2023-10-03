@@ -12,6 +12,8 @@ Team details:
 |2.|Anas|chemical|belgaum|
 |3.|Karuna|chemical|belgaum|<img src="https://github.com/CEER-A-DIV-ODD-2023/CEER_A1/assets/146189955/3a495d37-62e9-4bae-8b8f-183b9d8d69ae" width="70" height="100">
 |4.|Bharath|civil|yadgir|
+![IMG_20230926_192639](https://github.com/CEER-A-DIV-ODD-2023/CEER_A1/assets/146185602/5dc016df-2ca1-4fd4-ab46-3afbc143b039)
+
 
 
 
