@@ -10,8 +10,8 @@
 
 |function|mean 1|mean 2|mean 3|
 |--------|------|------|------|
-|drill bit dispensing|||
-|drill bit storage|||
+|drill bit dispensing|![download](https://github.com/CEER-A-DIV-ODD-2023/CEER_A1/assets/146185800/40b8c78b-2d0d-45d3-bfe8-f8338ea4636b)|![download (1)](https://github.com/CEER-A-DIV-ODD-2023/CEER_A1/assets/146185800/49c4432b-6592-41bd-9ea8-6444f3d511ec)|![download (2)](https://github.com/CEER-A-DIV-ODD-2023/CEER_A1/assets/146185800/e4a46523-e185-4a13-8595-733560c0df5c)|
+|drill bit storage|![images](https://github.com/CEER-A-DIV-ODD-2023/CEER_A1/assets/146185800/862924f7-d492-4e64-9173-175e7d48949e)|![images (1)](https://github.com/CEER-A-DIV-ODD-2023/CEER_A1/assets/146185800/1f901ae9-e308-43c8-a8c5-e70879859bcf)|![images (2)](https://github.com/CEER-A-DIV-ODD-2023/CEER_A1/assets/146185800/749a944d-2e40-4ea6-a1b2-dcfa9d9fd318)|
 
 ## concept selection
 
