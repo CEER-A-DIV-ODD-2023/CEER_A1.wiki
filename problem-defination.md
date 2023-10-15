@@ -25,5 +25,42 @@
 |20|when do you want the product?|1-2 months|||yes|
 
 ### problem definition 1.1:
+design an automatic drill bit dispenser with a budget of 3000. the dispenser must be 2x2x2 feet and hold 25-30 drill bits of various sizes. the dispenser be clearly labelled, have easy access and be automated and should be safe and portable and should be finished in 1-2 months
+
+## basic survey and requirements
+|sl no.|observation from survey|requirements|
+|------|-----------------------|------------|
+|1.|weight of the machine|lightweight and should be easy to carry|
+|2.|dispensing|dispense one at a time|
+|3.|cost|machine should be built within budget|
+|4.|materials to be used|aluminum and acrylic sheet|
+
+## identifying client objectives
+
+|sl no.|objectives|
+|------|----------|
+|1.|compatibility|
+|2.|materials used on|
+|3.|safety|
+|4.|accessories|
+|5.|warranty|
+|6.|colour|
+|7.|material|
+|8.|drill bit brand|
+
+## identify constraints
+
+|sl no.|constraints|
+|------|-----------|
+|1.|cost should be less than 3000 rupees|
+|2.|dimesions 2x2x2 feet|
+|3.|battery must be built in rechargeable lithium ion|
+|4.|battery must last 6-8 hours|
+|5.|must be portable|
+|6.|should not consume more than 900-1200W|
+|7.|must be finished in 1-2 months|
+
+
+
 
 
