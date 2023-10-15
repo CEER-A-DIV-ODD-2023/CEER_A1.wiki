@@ -60,6 +60,20 @@ design an automatic drill bit dispenser with a budget of 3000. the dispenser mus
 |6.|should not consume more than 900-1200W|
 |7.|must be finished in 1-2 months|
 
+## establish functions
+|sl. no|functions|
+|------|---------|
+|1.|hold 25-30 drill bits|
+|2.|clearly labelled|
+|3.|oragnized|
+|4.|automated|
+|5.|adjustable|
+
+## problem defination 1.2
+
+design a automatic drill bit dispenser which is portable and user friendly. the machine should dispense one drill bit at a time and should have the capacity to store 25-30 drill bits. the machine must be portable and must have dimensions of 2 cubic feet. the machibe should be built in less the 3000 rupees and be finished in 1-2 months
+
+
 
 
 
