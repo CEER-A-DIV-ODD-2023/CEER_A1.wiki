@@ -67,7 +67,7 @@ design an automatic drill bit dispenser with a budget of 3000. the dispenser mus
 |2.|clearly labelled|
 |3.|oragnized|
 |4.|automated|
-|5.|adjustable|
+|5.|adjustabli|
 
 ## problem defination 1.2
 
