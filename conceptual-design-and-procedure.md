@@ -31,4 +31,55 @@ concept design 4 ( KARUNA)
 
 <img src="https://github.com/CEER-A-DIV-ODD-2023/CEER_A1/assets/146185800/283d794e-f6b7-4915-acf9-b1c1c0141efa" width="500" length="1000">
 
+# ENGINEERING DESIGN 3
+## assign weights to the objectives
+
+
+|objectives|weights|
+|----------|-------|
+|safety|9|
+|ease of use|6|
+|cost|5|
+|use of standard parts|8|
+|portability|3|
+
+## PUGH CHART FOR 4 ALTERNATIVE DESIGNS SHOWN
+
+|design objectives|weight|design 1|design 2|design 3|design 4|
+|-----------------|------|--------|--------|--------|--------|
+|safety|9|++|++|datum|++|
+|ease of use|6|0|0|datum|0|
+|portability|3|+|+|datum|-|
+|use of standard parts|8|++|+|datum|+|
+|cost|5|--|+|datum|-|
+|score(+)||37|31|--|29|
+|score(-)||10|3|--|5|
+|total|31|27|28|0|24|
+
+## JUSTIFICATION FOR THE SCORES GIVEN
+
+![Review-1 1   Read-Only  - PowerPoint 10_24_2023 7_48_36 PM](https://github.com/CEER-A-DIV-ODD-2023/CEER_A1/assets/146185800/0cca0e7c-f374-4a25-9877-a5718e2463e5)
+
+## SUBFUNCTION INTERACTION DETAILS
+
+### subsystem list
+
+|sl no.|subsystem|
+|------|---------|
+|1|drill bit dispensing|
+|2|drill bit handling|
+|3|indication|
+
+|drill bit dispensing|drill bit handling|indication|
+|--------------------|------------------|----------|
+|spatial|||
+|data||yes|
+|material|||
+
+|drill bit handling|drill bit dispensing|indication|
+|spatial|||
+|data||yes|
+|material|||
+
+
 
