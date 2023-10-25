@@ -1,5 +1,7 @@
-# engineering design 1
-## need statement
+# Engineering design 1
+## NEED STATEMENT - **AUTOMATIC DRILL BIT DISPENSER**  
+
+   
 
 |sl no.|questions|answers|objective|function|constraint|
 |------|---------|-------|---------|--------|----------|
@@ -24,10 +26,10 @@
 |19|what brand of drill bits will you use to dispense with the machine?|bosch masonry|yes|||
 |20|when do you want the product?|1-2 months|||yes|
 
-### problem definition 1.1:
+### Problem definition 1.1:
 design an automatic drill bit dispenser with a budget of 3000. the dispenser must be 2x2x2 feet and hold 25-30 drill bits of various sizes. the dispenser be clearly labelled, have easy access and be automated and should be safe and portable and should be finished in 1-2 months
 
-## basic survey and requirements
+## Basic survey and requirements
 |sl no.|observation from survey|requirements|
 |------|-----------------------|------------|
 |1.|weight of the machine|lightweight and should be easy to carry|
@@ -35,7 +37,7 @@ design an automatic drill bit dispenser with a budget of 3000. the dispenser mus
 |3.|cost|machine should be built within budget|
 |4.|materials to be used|aluminum and acrylic sheet|
 
-## identifying client objectives
+## Identifying client objectives
 
 |sl no.|objectives|
 |------|----------|
@@ -48,7 +50,7 @@ design an automatic drill bit dispenser with a budget of 3000. the dispenser mus
 |7.|material|
 |8.|drill bit brand|
 
-## identify constraints
+## Identified constraints
 
 |sl no.|constraints|
 |------|-----------|
@@ -60,7 +62,7 @@ design an automatic drill bit dispenser with a budget of 3000. the dispenser mus
 |6.|should not consume more than 900-1200W|
 |7.|must be finished in 1-2 months|
 
-## establish functions
+## Establish functions
 |sl. no|functions|
 |------|---------|
 |1.|hold 25-30 drill bits|
@@ -71,7 +73,7 @@ design an automatic drill bit dispenser with a budget of 3000. the dispenser mus
 
 ## problem defination 1.2
 
-design a automatic drill bit dispenser which is portable and user friendly. the machine should dispense one drill bit at a time and should have the capacity to store 25-30 drill bits. the machine must be portable and must have dimensions of 2 cubic feet. the machibe should be built in less the 3000 rupees and be finished in 1-2 months
+Design a automatic drill bit dispenser which is portable and user friendly. the machine should dispense one drill bit at a time and should have the capacity to store 25-30 drill bits. the machine must be portable and must have dimensions of 2 cubic feet. the machibe should be built in less the 3000 rupees and be finished in 1-2 months
 
 
 
