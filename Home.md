@@ -1,6 +1,6 @@
  team number: A1
 
-Mentor name: Dr. Shushant Jadav
+Mentor name: Prof. Sushant Jadhav
 
 need statement: automatic drill bit dispenser
 
