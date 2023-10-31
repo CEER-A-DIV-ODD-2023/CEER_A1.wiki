@@ -3,7 +3,7 @@
 
    
 
-|sl no.|questions|answers|objective|function|constraint|
+|sl no.|Questions|Answers|Objective|Function|Constraint|
 |------|---------|-------|---------|--------|----------|
 |1|What is your budget?|It should not exceed 3000 rupees|||yes|
 |2|What size should it be?|The size should be 2x2x2 feet|||yes|
@@ -25,7 +25,7 @@
 
 
 ### Problem definition 1.1:
-Design an Automatic drill bit dispenser with a budget of 3000. the dispenser must be 2x2x2 feet and hold 25-30 drill bits of various sizes. The dispenser be clearly labelled, have easy access and be Automated and should be safe and portable and should be finished in 1-2 months
+Design an Automatic drill bit dispenser with a budget of 3000. The dispenser must be 2x2x2 feet and hold 25-30 drill bits of various sizes. The dispenser be clearly labelled, have easy access and be Automated and should be safe and portable and should be finished in 1-2 months
 
 ## Basic survey and requirements
 |sl no.|observation from survey|requirements|
