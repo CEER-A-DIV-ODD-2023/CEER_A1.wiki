@@ -17,7 +17,6 @@
 |10|What safety measures should we keep in mind?|it should be user friendy and have easy access to minimize injuries|yes|||
 |11|Do you want the machine to carry additional accessories?|safety glasses and gloves are needed|yes|||
 |12|Do you prefer any warranty?|we want a 6 month warranty|||yes|
-
 |13|do you want it to be portable?|yes and light|||yes|
 |14|whats the energy consumption limit?|900-1200W|||yes|
 |15|do you want any specific color|black is preferred|yes|||
