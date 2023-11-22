@@ -24,7 +24,7 @@
 |17|when do you want the product?|1-2 months|||yes|
 
 
-### Problem definition 1.1:
+### Problem definition 1:
 Design an Automatic drill bit dispenser with a budget of 3000. The dispenser must be 2x2x2 feet and hold 25-30 drill bits of various sizes. The dispenser be clearly labelled, have easy access and be Automated and should be safe and portable and should be finished in 1-2 months
 
 ## Basic survey and requirements
@@ -69,7 +69,7 @@ Design an Automatic drill bit dispenser with a budget of 3000. The dispenser mus
 |4.|Automated|
 |5.|Adjustable|
 
-## Problem Defination 1.2
+## Problem Defination 2
 
 Design a Automatic drill bit dispenser which is portable and user friendly. The Machine should dispense one drill bit at a time and should have the capacity to store 25-30 drill bits. The Machine must be portable and must have dimensions of 2 cubic feet. The Machibe should be built in less the 3000 rupees and be finished in 1-2 months
 
