@@ -10,18 +10,29 @@
 
 |function|mean 1|mean 2|mean 3|
 |--------|------|------|------|
-|drill bit dispensing|![download](https://github.com/CEER-A-DIV-ODD-2023/CEER_A1/assets/146185800/40b8c78b-2d0d-45d3-bfe8-f8338ea4636b)|![download (1)](https://github.com/CEER-A-DIV-ODD-2023/CEER_A1/assets/146185800/49c4432b-6592-41bd-9ea8-6444f3d511ec)|![download (2)](https://github.com/CEER-A-DIV-ODD-2023/CEER_A1/assets/146185800/e4a46523-e185-4a13-8595-733560c0df5c)|
-|drill bit storage|![images](https://github.com/CEER-A-DIV-ODD-2023/CEER_A1/assets/146185800/862924f7-d492-4e64-9173-175e7d48949e)|![images (1)](https://github.com/CEER-A-DIV-ODD-2023/CEER_A1/assets/146185800/1f901ae9-e308-43c8-a8c5-e70879859bcf)|![images (2)](https://github.com/CEER-A-DIV-ODD-2023/CEER_A1/assets/146185800/749a944d-2e40-4ea6-a1b2-dcfa9d9fd318)|
+|on/off|![switch](https://github.com/CEER-A-DIV-ODD-2023/CEER_A1/assets/146185800/cd01717b-6313-45c9-bb7e-b1daa15e93b0)|![download](https://github.com/CEER-A-DIV-ODD-2023/CEER_A1/assets/146185800/9515d45d-f56a-4ad5-9488-0e16093ac88e)|![sensor](https://github.com/CEER-A-DIV-ODD-2023/CEER_A1/assets/146185800/64867a38-2a91-497a-aac1-8555a4321d8e)|![button](https://github.com/CEER-A-DIV-ODD-2023/CEER_A1/assets/146185800/c4483bbb-b517-4173-8e21-5616609d2dfe)|
+|porting|![WhatsApp Image 2023-11-27 at 09 55 06_6c71efdf](https://github.com/CEER-A-DIV-ODD-2023/CEER_A1/assets/146185800/e3e146c0-584b-4a46-b53a-2783cf7ef4e5)|![WhatsApp Image 2023-11-27 at 09 56 00_53162895](https://github.com/CEER-A-DIV-ODD-2023/CEER_A1/assets/146185800/25ae4bc0-c562-4386-907f-f32bc6400fca)|<img src="https://github.com/CEER-A-DIV-ODD-2023/CEER_A1/assets/146185800/ad2f560b-5ed1-47e3-8fe0-2ee1adbfc289" width="200" length="200">|
+|moving of drill bits|![WhatsApp Image 2023-11-27 at 09 59 12_877391fc](https://github.com/CEER-A-DIV-ODD-2023/CEER_A1/assets/146185800/0d8048d4-e710-4317-955a-d055558389bf)|![WhatsApp Image 2023-11-27 at 10 02 14_136a0c0d](https://github.com/CEER-A-DIV-ODD-2023/CEER_A1/assets/146185800/382b50f2-bc61-461d-9965-7c44fa67e98d)|![WhatsApp Image 2023-11-27 at 10 22 56_14ffb96c](https://github.com/CEER-A-DIV-ODD-2023/CEER_A1/assets/146185800/31305986-b3b5-4e84-b6bc-312a2d4c8e59)|
+|dispensing of drill bits|![WhatsApp Image 2023-11-27 at 10 14 23_50057a80](https://github.com/CEER-A-DIV-ODD-2023/CEER_A1/assets/146185800/db1e1e16-cc8d-43be-9cd7-a9baf0184be8)|![WhatsApp Image 2023-11-27 at 10 14 51_2c426ce1](https://github.com/CEER-A-DIV-ODD-2023/CEER_A1/assets/146185800/94da7c8b-1d37-4c2e-bb45-a222efae36a4)|![WhatsApp Image 2023-11-27 at 10 16 42_007aa151](https://github.com/CEER-A-DIV-ODD-2023/CEER_A1/assets/146185800/478899d8-4299-454b-94a9-71ece787baba)|
+
+
+
+
+
+
+
+
 
 ## Concept selection
 
 concept design 1 (RAED)
 
-![Kaagaz_20231015_20534114649 raed pdf - Personal - Microsoft​ Edge 10_15_2023 11_21_09 PM](https://github.com/CEER-A-DIV-ODD-2023/CEER_A1/assets/146185800/e97d8e58-3203-484e-81a9-42279995f7de)
+
+
 
 concept design 2 (ANAS)
 
-![Kaagaz_20231015_205312673692 anas pdf and 1 more page - Personal - Microsoft​ Edge 10_15_2023 11_24_08 PM](https://github.com/CEER-A-DIV-ODD-2023/CEER_A1/assets/146185800/805ebab3-3c65-4278-b379-ec8c5ddbeb75)
+
 
 concept design 2 (BHARATH)
 
