@@ -5,7 +5,7 @@
 
 |sl no.|Questions|Answers|Objective|Function|Constraint|
 |------|---------|-------|---------|--------|----------|
-|1|What is your budget?|It should not exceed 3000 rupees||||
+|1|What is your budget?|It should not exceed 3000 rupees||yes||
 |2|What size should it be?|The size should be 2x2x2 feet|||yes|
 |3|What should be the capacity? Which refers to how many drill bits it can hold|25 to 30 drill bits||yes||
 |4|Should be compatible with different sizes|Yes it should be compatible with various sizes and types of drill bits|yes|||
