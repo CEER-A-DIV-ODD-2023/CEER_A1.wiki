@@ -32,6 +32,7 @@ concept design 1 (RAED)
 
 
 concept design 2 (ANAS)
+
 <img src=https://github.com/CEER-A-DIV-ODD-2023/CEER_A1/assets/146185800/2937c96d-a077-4bd6-b66f-c2333f49316b width="500" length="1000">
 
 
