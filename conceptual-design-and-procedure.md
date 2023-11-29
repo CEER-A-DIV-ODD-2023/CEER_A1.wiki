@@ -1,5 +1,4 @@
 # Engineering design 2
-#My name is sheela,sheela ki javani im too sexy for you, mein tere hath na aayi
 ## Function tree
 <img src="https://github.com/CEER-A-DIV-ODD-2023/CEER_A1/assets/146185800/9882d443-f5e8-4462-85a7-08b5be9ab3da" width="700" length="100">
 
