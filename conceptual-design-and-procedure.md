@@ -32,10 +32,10 @@ concept design 1 (RAED)
 
 
 concept design 2 (ANAS)
-<img src=https://github.com/CEER-A-DIV-ODD-2023/CEER_A1/assets/146185800/2937c96d-a077-4bd6-b66f-c2333f49316b width="700" length="1000">
+<img src=https://github.com/CEER-A-DIV-ODD-2023/CEER_A1/assets/146185800/2937c96d-a077-4bd6-b66f-c2333f49316b width="500" length="1000">
 
 
-concept design 2 (BHARATH)
+concept design 3 (BHARATH)
 
 ![Kaagaz_20231015_205312673692 anas pdf and 1 more page - Personal - Microsoft​ Edge 10_15_2023 11_24_37 PM](https://github.com/CEER-A-DIV-ODD-2023/CEER_A1/assets/146185800/eac8eea0-b80e-4079-ac1e-448ae00ebe50)
 
