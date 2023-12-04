@@ -4,7 +4,7 @@
 
 ## Function clustering
 
-<img src="https://github.com/CEER-A-DIV-ODD-2023/CEER_A1/assets/146185800/3491f5cf-3821-46ef-a86d-ca5fddc2fd11" width="700" length="100">
+<img src="https://github.com/CEER-A-DIV-ODD-2023/CEER_A1/assets/146185800/d21e1cff-1a34-4a3c-bf6f-cdc5d7df5e54" width="700" length="100">
 
 ## Morphlogical chart
 
