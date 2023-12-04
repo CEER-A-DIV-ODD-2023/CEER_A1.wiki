@@ -23,7 +23,7 @@
 
 
 
-## Concept selection
+## Concepts Generated
 
 concept design 1 (RAED)
 
@@ -45,6 +45,10 @@ concept design 4 ( KARUNA)
 <img src="https://github.com/CEER-A-DIV-ODD-2023/CEER_A1/assets/146185800/283d794e-f6b7-4915-acf9-b1c1c0141efa" width="500" length="1000">
 
 # CONCEPT SELECTION
+
+## Selected concept
+<img src="https://github.com/CEER-A-DIV-ODD-2023/CEER_A1/assets/146185800/2ea3af89-440e-4369-a8ad-0bd380cdd177" width="500" length="1000">
+
 ## assign weights to the objectives
 
 
