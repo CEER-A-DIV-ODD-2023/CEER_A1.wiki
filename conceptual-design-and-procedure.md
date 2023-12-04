@@ -44,7 +44,7 @@ concept design 4 ( KARUNA)
 
 <img src="https://github.com/CEER-A-DIV-ODD-2023/CEER_A1/assets/146185800/283d794e-f6b7-4915-acf9-b1c1c0141efa" width="500" length="1000">
 
-# ENGINEERING DESIGN 3
+# CONCEPT SELECTION
 ## assign weights to the objectives
 
 
