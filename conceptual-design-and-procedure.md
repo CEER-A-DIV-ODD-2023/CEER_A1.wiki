@@ -49,6 +49,12 @@ concept design 4 ( KARUNA)
 ## Selected concept
 <img src="https://github.com/CEER-A-DIV-ODD-2023/CEER_A1/assets/146185800/2ea3af89-440e-4369-a8ad-0bd380cdd177" width="500" length="1000">
 
+## 3D DESIGN
+![WhatsApp Image 2023-12-06 at 14 16 02_14cff839](https://github.com/CEER-A-DIV-ODD-2023/CEER_A1/assets/146185602/716010b0-1e18-461b-bc13-dd897dd18fb9)
+![4](https://github.com/CEER-A-DIV-ODD-2023/CEER_A1/assets/146185602/2b656e71-e38e-4bfb-83d1-5188d610c3a5)
+![WhatsApp Image 2023-12-06 at 14 16 02_5c729c98](https://github.com/CEER-A-DIV-ODD-2023/CEER_A1/assets/146185602/11e1fbb8-1064-46e4-a8c5-e183e4fd6211)
+![WhatsApp Image 2023-12-06 at 14 16 02_2b17f736](https://github.com/CEER-A-DIV-ODD-2023/CEER_A1/assets/146185602/7bbe2b39-fc42-47c8-8a90-b8dc4038841d)
+
 ## assign weights to the objectives
 
 
@@ -59,7 +65,6 @@ concept design 4 ( KARUNA)
 |cost|5|
 |use of standard parts|8|
 |portability|3|
-
 ## PUGH CHART FOR 4 ALTERNATIVE DESIGNS SHOWN
 
 |design objectives|weight|design 1|design 2|design 3|design 4|
